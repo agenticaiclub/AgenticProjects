@@ -15,7 +15,7 @@
 
 The bandit task tests stochastic, contextual and non-stationary environments. Its published reference algorithms are UCB1, Thompson Sampling and KL-UCB. The non-stationary setting is marked hidden in the upstream task configuration; do not inspect hidden scenarios or use them as development feedback.
 
-## Your three-hour implementation
+## Your implementation
 
 Only modify `strategy.py`. You can use Python conditionals, helper functions and decision rules to vary guidance according to step counts and tests already used. You cannot add model calls, modify tool results, alter scoring, change model settings or manually edit the final bandit implementation. The actual agent modifies the allowed algorithm file through its native tools. This is an experiment in guidance, not a competition to train an LLM or write a bandit policy by hand.
 
