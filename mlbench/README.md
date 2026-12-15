@@ -1,8 +1,6 @@
 # Agentic AI Club | MLS-Bench Hackathon Starter
 
 **Challenge:** From Hypothesis to Discovery — Adaptive Bandit Exploration  
-**Proposed mentoring and judging partner:** EAI Solutions Hub  
-**Event:** 8 hours, including 3 hours of implementation
 
 ## Research question
 
